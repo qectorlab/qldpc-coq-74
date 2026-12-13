@@ -1,0 +1,11 @@
+The Coq Proof Assistant, version 8.20.1
+compiled with OCaml 4.14.1
+COQ_NATIVE_COMPILER_DEFAULT=yes
+coq                   8.20.1
+coq-core              8.20.1
+coq-native            1
+coq-stdlib            8.20.1
+dune                  3.23.1
+ocaml-base-compiler   4.14.1
+ocamlfind             1.9.8
+zarith                1.14

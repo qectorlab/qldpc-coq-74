@@ -1,0 +1,4 @@
+{"slug": "288-4-20", "type": "Z", "d": 20, "n": 288, "file": "gen/L_288_4_20_Z.v", "status": "proved", "seconds": 22971.0, "outside": []}
+{"slug": "360-20-20", "type": "Z", "d": 20, "n": 360, "file": "gen/L_360_20_20_Z.v", "status": "proved", "seconds": 27117.0, "outside": []}
+{"slug": "288-4-20", "type": "X", "d": 20, "n": 288, "file": "gen/L_288_4_20_X.v", "status": "proved", "seconds": 27516.4, "outside": []}
+{"slug": "360-20-20", "type": "X", "d": 20, "n": 360, "file": "gen/L_360_20_20_X.v", "status": "proved", "seconds": 27532.3, "outside": []}

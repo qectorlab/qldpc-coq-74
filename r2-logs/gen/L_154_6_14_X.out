@@ -1,0 +1,71 @@
+Closed under the global context
+Axioms:
+sub_spec :
+  forall x y : int,
+  to_Z (x - y) = BinInt.Z.modulo (BinInt.Z.sub φ (x)%uint63 φ (y)%uint63) wB
+sub : int -> int -> int
+PArray.set : forall A : Type, array A -> int -> A -> array A
+of_to_Z : forall x : int, of_Z φ (x)%uint63 = x
+PArray.make : forall A : Type, int -> A -> array A
+ltb_spec :
+  forall x y : int,
+  (x <? y)%uint63 = true <-> BinInt.Z.lt φ (x)%uint63 φ (y)%uint63
+ltb : int -> int -> bool
+lsr_spec :
+  forall x p : int,
+  to_Z (x >> p) =
+  BinInt.Z.div φ (x)%uint63 (BinInt.Z.pow (Zpos 2) φ (p)%uint63)
+lsr : int -> int -> int
+lsl_spec :
+  forall x p : int,
+  to_Z (x << p) =
+  BinInt.Z.modulo
+    (BinInt.Z.mul φ (x)%uint63 (BinInt.Z.pow (Zpos 2) φ (p)%uint63)) wB
+lsl : int -> int -> int
+lor_spec : forall x y i : int, bit (x lor y) i = (bit x i || bit y i)%bool
+lor : int -> int -> int
+PArray.length_set :
+  forall (A : Type) (t : array A) (i : int) (a : A),
+  PArray.length (PArray.set t i a) = PArray.length t
+PArray.length_make :
+  forall (A : Type) (size : int) (a : A),
+  PArray.length (PArray.make size a) =
+  (if (size ≤? PArray.max_length)%uint63 then size else PArray.max_length)
+PArray.length : forall A : Type, array A -> int
+leb_spec :
+  forall x y : int,
+  (x ≤? y)%uint63 = true <-> BinInt.Z.le φ (x)%uint63 φ (y)%uint63
+leb : int -> int -> bool
+land : int -> int -> int
+int : Set
+PArray.get_set_same :
+  forall (A : Type) (t : array A) (i : int) (a : A),
+  (i <? PArray.length t)%uint63 = true -> PArray.get (PArray.set t i a) i = a
+PArray.get_set_other :
+  forall (A : Type) (t : array A) (i j : int) (a : A),
+  i <> j -> PArray.get (PArray.set t i a) j = PArray.get t j
+PArray.get_out_of_bounds :
+  forall (A : Type) (t : array A) (i : int),
+  (i <? PArray.length t)%uint63 = false -> PArray.get t i = PArray.default t
+PArray.get_make :
+  forall (A : Type) (a : A) (size i : int),
+  PArray.get (PArray.make size a) i = a
+PArray.get : forall A : Type, array A -> int -> A
+eqb_refl : forall x : int, (x =? x)%uint63 = true
+eqb_correct : forall i j : int, (i =? j)%uint63 = true -> i = j
+eqb : int -> int -> bool
+PArray.default_set :
+  forall (A : Type) (t : array A) (i : int) (a : A),
+  PArray.default (PArray.set t i a) = PArray.default t
+PArray.default : forall A : Type, array A -> A
+PArray.array : Type -> Type
+add_spec :
+  forall x y : int,
+  to_Z (x + y) = BinInt.Z.modulo (BinInt.Z.add φ (x)%uint63 φ (y)%uint63) wB
+add : int -> int -> int
+File "./gen/L_154_6_14_X.v", line 33, characters 80-95:
+Warning: native_compute disabled at configure time; falling back to
+vm_compute. [native-compiler-disabled,native-compiler,default]
+File "./gen/L_154_6_14_X.v", line 33, characters 109-113:
+Warning: Native compiler is disabled, falling back to VM conversion test.
+[native-compiler-disabled,native-compiler,default]

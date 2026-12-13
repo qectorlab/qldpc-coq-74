@@ -1,0 +1,602 @@
+{
+ "board": "github.com/unitaryfoundation/qldpc-challenge",
+ "board_pin": "3e44db1f1ba59cebaa51189fff55fd51a6c1b693",
+ "board_head": "9b09e372b80d92d99ce2bba81b6b0b17ea7b0990",
+ "compared_on": "2026-12-01",
+ "recipe": "sha256 of compact JSON {\"X\": rows, \"Z\": rows}, each support sorted, rows of each side sorted (verify/qldpc_verify.py: checks_sha256)",
+ "note": "For each of the 74 entries: the checks_sha256 of the entry at board_head, equal to the one at board_pin and to that of the matrices in the two proof files; the distances proved here, equal to the board's on both sides; the level and tool the board records at board_head.",
+ "entries": [
+  {
+   "slug": "98-6-14-b",
+   "checks_sha256": "fc1baf49abb5726fb9038f3ba00f91cd39f7a280769774e41da663569e5f6e75",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "108-4-14",
+   "checks_sha256": "56212c9aaad0d5000fb34d2e5a3eca772d6de232116436f90857c5e03a63834a",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "108-8-14",
+   "checks_sha256": "e8da1f671a2c380f33ca112b331db27ff6e60a93be06cee6e3b907556110771b",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "112-6-14",
+   "checks_sha256": "979389a1af968cd85dcd2c42de235b65045678d4794021ee44f33d977bb80e23",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "116-2-15-b",
+   "checks_sha256": "1a5f1be668bb1973808ae56985bb3348a9ca332c1594a3c30e18e0d2898242b1",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "120-4-15",
+   "checks_sha256": "4430707b68ce7ae591d7e3bde3734aa7e2bfdb68dd6899fb7cb120c547062c40",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "120-8-14",
+   "checks_sha256": "60a368b1e868e4d0702084465143a28861e89037c7a2d99fdd13dc3b7780caa5",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "120-12-14",
+   "checks_sha256": "7ef0bcf108de718c30563fd4f912bc42aab32be6ed5e7f6329780a69a1fc7189",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "125-6-13",
+   "checks_sha256": "e71b950545f253a159f32968b90f20125a59fc676c8537984bcc0d556f0f5e99",
+   "d_X": 14,
+   "d_Z": 13,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "126-4-15",
+   "checks_sha256": "abade8dcf58485900a50d2d4115f0f6da3ff61fb69e07ea9b2b2930b713b7616",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "126-6-14",
+   "checks_sha256": "06568f09bf6575ec8fdc97fb437d564e6e45aa215fb20d27fa9b238cf1c1a99c",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "128-2-16",
+   "checks_sha256": "ab98679eb0074e740b0c278e76982b146318003a5fd5a9f1c73e720d9edffaef",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "140-6-15",
+   "checks_sha256": "003ca30603ec6b7e1cc3d1a24ff8488f7edac03a4b6bcda1ed7f8be29ba0e957",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "144-4-16",
+   "checks_sha256": "bae9747aabe50a8d7b7bdb426c0008522c05327ea9d444b2faf0393c723ae0b4",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "144-8-14",
+   "checks_sha256": "25bd781450770f403d9bea9af08b5d2a00dbbcf02d510f1b68d58e19dcb74149",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "144-14-14",
+   "checks_sha256": "561853b35e28d36457caa214c7cc8ea1bedcda83d91aae851f0245f873be4374",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "146-18-14",
+   "checks_sha256": "4e1d882ba68a0293245d59ec238cbc6de14df664d79e83cc33f68aa78608aafc",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "153-6-15",
+   "checks_sha256": "9fdef1081e1a27009f30395fe839b6270221a18ad2e17c6166f2e75835d6b93b",
+   "d_X": 16,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "154-6-14",
+   "checks_sha256": "be08829e4af873bd820bc0e93f94d539c257040e2a65a70bc5ce6b6cccc0e7a4",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "154-6-16",
+   "checks_sha256": "72e693ad39e2c883b70c915faf0ae28d5d76b69f4e2b3d8b2c20233ca8aa23c2",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "162-8-14",
+   "checks_sha256": "cb752c4e17d9951802716bcff156c0bd7347e5075d5449588475ed43ce65717c",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "162-8-15",
+   "checks_sha256": "e30e5f2ba4331aa0929a632f9241e1eec98093c2bf6f8828d2400b6e258b57f1",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "167-10-13",
+   "checks_sha256": "4f4df1af0568a75d999ad689e2bd9881130f3ee459d6c92dbdc404cccf6ed672",
+   "d_X": 14,
+   "d_Z": 13,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "168-4-14-b",
+   "checks_sha256": "c7ffc4f22b4b967f3994ace94fe18c31ab95c77751297d40c1e587e153e38d15",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "168-6-16",
+   "checks_sha256": "b5a43ed17bfe12ac930e069a425e150875e4956b2a4ccbb0870f206784a458f8",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "168-10-14",
+   "checks_sha256": "bf320b0b13251cc6f1902428035b7892ec6e2c352730cee4153540117a723c3c",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "168-12-15",
+   "checks_sha256": "b7c77d805c5e8ca072c5bde16aeeb5f0a442e962ad8b22308278ffc1c9c5b379",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "168-20-14",
+   "checks_sha256": "ca14e737c838f4ac5e2323de3ecca68e6d59f2bb2bbeb8065f56c7c0a5b86ab7",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "170-32-14",
+   "checks_sha256": "ba73d56928693e6e39e8e0b489a40dee47b1eaa660d94591ce8904f87fcab9c5",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "174-4-18",
+   "checks_sha256": "a8783b9545b468ad56642888e8859c662d715e87f832e2a90345917b686aa0c1",
+   "d_X": 18,
+   "d_Z": 18,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "180-2-15",
+   "checks_sha256": "ba6641d57810249b60c56d3c1a708bada6d809727132a0fb026013b00ce8f7fa",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "180-4-14",
+   "checks_sha256": "3f9ad8ea182ed9fe9cdb910782dfc2762714e3617e52c6d4b613ddd76cf7371b",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "180-4-15",
+   "checks_sha256": "76ae0c5039817bb6fb5f6696fb6fd7015bbeb4506853338fb1289c9b081b66b2",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "180-8-16",
+   "checks_sha256": "f3f385696efc43ed90d9e2cbdab4b44fd9f658aaa101aa39967454d81ba4faad",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "180-16-14",
+   "checks_sha256": "952cc260037f39fcb3da9978191a43042b8b7676fc9ebda03f1248176793932e",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "180-18-14",
+   "checks_sha256": "8f62cd65925f414fe5a0fd70131305abe3d957f12fbe27bf4f1e765b9a030fc2",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "Public exactA and exactB"
+  },
+  {
+   "slug": "180-20-14",
+   "checks_sha256": "9d17f9301d0685cc5564b68001d60b999a6d6965de2d28c8c3879c14a62ba057",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "Public exactA and exactB"
+  },
+  {
+   "slug": "180-22-14",
+   "checks_sha256": "d4d9eac9934a54deba11326c0c42837dea31b466f0289908f039452cab7d3058",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "186-10-14",
+   "checks_sha256": "c901d9df3d49c91ac5d21babb8f954ff181eb5c18a185dc8e0628168856b36ec",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "186-14-15",
+   "checks_sha256": "8e5848d2d693f2b6fbe0ecee23ba241c98d3aef4e33662004a1929c4f82f942d",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "186-20-16",
+   "checks_sha256": "a36d43dbc81203d95423fc30d5797d5b6b9b3a2e3cd27ff14805e80d1de49f5f",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "192-8-16",
+   "checks_sha256": "5ea86a15d51bcb59c6e0d44c9bdb64608baeaa30d9e1163df7753a48b5ba8181",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "196-2-14-b",
+   "checks_sha256": "17c1882161a2231293428455301a661d5911e7304f9f6b5ec542a60cb08f1102",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "200-8-14",
+   "checks_sha256": "460e0373bd3e4a4859c2a491726e1e88eb419d2b39a923350c010c58ff2edce6",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "210-8-16",
+   "checks_sha256": "ad9af8b2e2a12cecb2fd95e0f2721216a5792bfec30823684886769b4055f1e3",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "210-26-14",
+   "checks_sha256": "8b182dfccb5416c7169b5e9007ae875e038a2458969b8b7765e89f5461f474f1",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "216-4-18",
+   "checks_sha256": "a1a18361ca3da2a4e98d90b8efe0466dcf5e69f1bb753e83f16af8e6b58a9630",
+   "d_X": 18,
+   "d_Z": 18,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "216-8-14",
+   "checks_sha256": "9f444bb0ad7b2759711dcb7f2f2af92efba1bd186ecdbd05648a971b57481255",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "216-8-16",
+   "checks_sha256": "8b16333492c59a09996a14d58515c356943bd057556e5debd8c116b0fd8f03da",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "224-18-15",
+   "checks_sha256": "7e1a2c9c98457c9d95d98973ce11b504476ad047e64a88df5f50b05d5204e8a1",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "238-6-18",
+   "checks_sha256": "4ddf326e72c537dc667fc08cc5ad70d693f18f17efd8b6a53dd580751e95cb2a",
+   "d_X": 18,
+   "d_Z": 18,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "240-8-14",
+   "checks_sha256": "466d6cfeb28d581d6780823d02eebb66e41198b72026811bab38a2bce62313e0",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "240-8-16",
+   "checks_sha256": "8432a9ae99c0aa2c807f170e056ae1d87fb440ca49bba7477fdb34f7151be0c2",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "252-12-16",
+   "checks_sha256": "ebdf5ece6582df1985829d9aad37921262d580580542c42b39fef82d54363671",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "264-4-19",
+   "checks_sha256": "9bafe897330654daa7b818a8c1976acdab02982b910205f8d2bd7f43771952c2",
+   "d_X": 19,
+   "d_Z": 19,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "264-8-18",
+   "checks_sha256": "21df670a4897b72dcfc688eafd90f3686ef9ae22db5eff71d3ae077df0f66dbc",
+   "d_X": 18,
+   "d_Z": 18,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "280-6-15",
+   "checks_sha256": "6c614ac0ef6cf06c7751c3f3f2a9f03ebca35493ae6fd32d61120e2515c6ad3f",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "288-4-20",
+   "checks_sha256": "99acc1d749c521483519f6afcf6c3ad200c4989ad5aebb10c08e8e15f07bd077",
+   "d_X": 20,
+   "d_Z": 20,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "288-6-16",
+   "checks_sha256": "83808ab4f0170f5e0fd523567e36fa66641e46a6d4134555558c948f1c9e7391",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "288-12-16",
+   "checks_sha256": "9fde16decd35b791cf78737aaf4c76078fb7124944ec8cb1d374af4e99f08fd9",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "288-12-18",
+   "checks_sha256": "40cdb0cc3949de6c24ce5d05507b2474adc09a5c5904a934c60cf15f78debaec",
+   "d_X": 18,
+   "d_Z": 18,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "288-16-16",
+   "checks_sha256": "6d2147b0fae546a6a8dfbaf583bf45bccd4188817626cea094b5ca2e55512584",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "294-10-14",
+   "checks_sha256": "8f1ea38e79965ce8624c2fba6e12cb1ffca24ebae068b2c9a2274d3069c96b49",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "294-24-16",
+   "checks_sha256": "59b395444041fb0d822187221b94ea7109d88fa613f140fc218518d543b89677",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "300-8-14",
+   "checks_sha256": "8bc8cb928a6a7f4a14060683df4b31a11e0e1dbee1f40836eddb4aabc7998e6e",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "300-32-15",
+   "checks_sha256": "cf738a5bce4b705ec21bbefb9b1ea4613f5230960010798dbad2a44468b1bb8f",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "330-34-14",
+   "checks_sha256": "62b4fe826946579ad3c01191ba1926b19a11a24bdffb28ad5e7e6808c7dac016",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "340-16-18",
+   "checks_sha256": "bb68f01ba9a1fd98ad29b9c31e58e55eb2723b4ee0f700582413bb4a8cfda5df",
+   "d_X": 18,
+   "d_Z": 18,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "350-6-17",
+   "checks_sha256": "c872054dc4a0dca19fd91af12d10edc3f449e66ddefd51cdcdb352397fe170cb",
+   "d_X": 17,
+   "d_Z": 17,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "360-20-20",
+   "checks_sha256": "eb7440ee8c86df1edf1c363d15669b2398085af98c6702cdbc61b7fa07ba68e2",
+   "d_X": 20,
+   "d_Z": 20,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "373-8-15",
+   "checks_sha256": "be2b3ce6fc6f8c928cb4acd0a2cf941cc71acf54a70f01e7fca9fd910c3d57bb",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "378-24-16",
+   "checks_sha256": "f0198a794e456301a0bb3992bf0ff42e73773112926f9273cc7a64325c6b7f7e",
+   "d_X": 16,
+   "d_Z": 16,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  },
+  {
+   "slug": "392-8-15",
+   "checks_sha256": "fa1848334e0991b554d3bc96f8000248f60e580b5b7eca8ad48b4b43e31761e4",
+   "d_X": 15,
+   "d_Z": 15,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "QEDist 0.1 aeb7006147b7"
+  },
+  {
+   "slug": "392-102-14",
+   "checks_sha256": "7e291d381f8815cf5ec96bc5a59ed0fb093b91a64b8323e0883626964803fcd3",
+   "d_X": 14,
+   "d_Z": 14,
+   "board_level_at_head": "solver",
+   "board_tool_at_head": "tropidist b03ec2d4077f"
+  }
+ ]
+}

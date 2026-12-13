@@ -1,0 +1,12 @@
+From QecCert Require QecCert.
+From QecCert.gen Require L_186_20_16_Z.
+Definition n_expected : L_186_20_16_Z.n = 186 := eq_refl.
+Definition upper_expected :
+  (exists v, length v = L_186_20_16_Z.n /\ QecCert.InKer L_186_20_16_Z.rowsA v /\ QecCert.wt v = 16 /\ ~ QecCert.InRowSpace L_186_20_16_Z.n L_186_20_16_Z.rowsB v)
+  := L_186_20_16_Z.upper.
+Print Assumptions L_186_20_16_Z.cert_186_20_16_Z.
+Print Assumptions upper_expected.
+
+(* ---- what coqc answered ---- *)
+Closed under the global context
+Closed under the global context

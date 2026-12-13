@@ -1,0 +1,281 @@
+Get:1 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:2 https://cloud.r-project.org/bin/linux/ubuntu noble-cran40/ InRelease [3,631 B]
+Get:3 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1,575 kB]
+Get:4 https://cli.github.com/packages stable InRelease [3,917 B]
+Get:5 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [55.6 kB]
+Get:6 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1,534 kB]
+Get:7 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2,316 kB]
+Hit:8 http://archive.ubuntu.com/ubuntu noble InRelease
+Get:9 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:10 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:11 https://cloud.r-project.org/bin/linux/ubuntu noble-cran40/ Packages [82.9 kB]
+Get:12 https://cli.github.com/packages stable/main amd64 Packages [355 B]
+Get:13 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2,194 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.7 kB]
+Get:15 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1,862 kB]
+Get:16 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2,438 kB]
+Get:17 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.3 kB]
+Get:18 https://r2u.stat.illinois.edu/ubuntu noble InRelease [9,161 B]
+Get:19 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu noble InRelease [17.8 kB]
+Get:20 https://r2u.stat.illinois.edu/ubuntu noble/main amd64 Packages [3,171 kB]
+Get:21 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu noble/main amd64 Packages [60.9 kB]
+Get:22 https://r2u.stat.illinois.edu/ubuntu noble/main all Packages [10.7 MB]
+Fetched 26.5 MB in 4s (6,492 kB/s)
+Reading package lists...
+W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+m4 is already the newest version (1.4.19-4build1).
+m4 set to manually installed.
+unzip is already the newest version (6.0-28ubuntu4.1).
+xz-utils is already the newest version (5.6.1+really5.4.5-1ubuntu0.4).
+xz-utils set to manually installed.
+build-essential is already the newest version (12.10ubuntu1).
+The following additional packages will be installed:
+  bubblewrap ledit libamd3 libcolamd3 libcompiler-libs-ocaml-dev libglpk40
+  libgmpxx4ldbl libstdlib-ocaml libstdlib-ocaml-dev libsuitesparseconfig7
+  mercurial mercurial-common ocaml ocaml-base ocaml-interp ocaml-man
+  opam-installer
+Suggested packages:
+  libiodbc2-dev gmp-doc libgmp10-doc libmpfr-dev kdiff3 | kdiff3-qt | kompare
+  | meld | tkcvs | mgdiff qct python3-mysqldb python3-openssl python3-pygments
+  ocaml-doc elpa-tuareg opam-doc
+Recommended packages:
+  darcs
+The following NEW packages will be installed:
+  bubblewrap ledit libamd3 libcolamd3 libcompiler-libs-ocaml-dev libglpk40
+  libgmp-dev libgmpxx4ldbl libstdlib-ocaml libstdlib-ocaml-dev
+  libsuitesparseconfig7 mercurial mercurial-common ocaml ocaml-base
+  ocaml-interp ocaml-man opam opam-installer pkg-config
+0 upgraded, 20 newly installed, 0 to remove and 124 not upgraded.
+Need to get 145 MB of archives.
+After this operation, 495 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 bubblewrap amd64 0.9.0-1ubuntu0.3 [50.4 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble/universe amd64 libstdlib-ocaml amd64 4.14.1-1ubuntu1 [378 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble/universe amd64 ocaml-base amd64 4.14.1-1ubuntu1 [256 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble/universe amd64 ledit amd64 2.04-7build5 [60.4 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble/main amd64 libsuitesparseconfig7 amd64 1:7.6.1+dfsg-1build1 [12.9 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble/universe amd64 libamd3 amd64 1:7.6.1+dfsg-1build1 [27.2 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble/main amd64 libcolamd3 amd64 1:7.6.1+dfsg-1build1 [19.4 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble/universe amd64 libstdlib-ocaml-dev amd64 4.14.1-1ubuntu1 [8,453 kB]
+Get:9 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcompiler-libs-ocaml-dev amd64 4.14.1-1ubuntu1 [38.4 MB]
+Get:10 http://archive.ubuntu.com/ubuntu noble/universe amd64 libglpk40 amd64 5.0-1build2 [369 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgmpxx4ldbl amd64 2:6.3.0+dfsg-2ubuntu6.1 [9,888 B]
+Get:12 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgmp-dev amd64 2:6.3.0+dfsg-2ubuntu6.1 [340 kB]
+Get:13 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 mercurial-common all 6.7.2-1ubuntu2.2 [2,955 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 mercurial amd64 6.7.2-1ubuntu2.2 [328 kB]
+Get:15 http://archive.ubuntu.com/ubuntu noble/universe amd64 ocaml-interp amd64 4.14.1-1ubuntu1 [7,825 kB]
+Get:16 http://archive.ubuntu.com/ubuntu noble/universe amd64 ocaml amd64 4.14.1-1ubuntu1 [81.4 MB]
+Get:17 http://archive.ubuntu.com/ubuntu noble/universe amd64 ocaml-man all 4.14.1-1ubuntu1 [555 kB]
+Get:18 http://archive.ubuntu.com/ubuntu noble/universe amd64 opam-installer amd64 2.1.5-1 [1,256 kB]
+Get:19 http://archive.ubuntu.com/ubuntu noble/universe amd64 opam amd64 2.1.5-1 [2,584 kB]
+Get:20 http://archive.ubuntu.com/ubuntu noble/main amd64 pkg-config amd64 1.8.1-2build1 [7,264 B]
+Fetched 145 MB in 1s (158 MB/s)
+Selecting previously unselected package bubblewrap.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 122813 files and directories currently installed.)
+Preparing to unpack .../00-bubblewrap_0.9.0-1ubuntu0.3_amd64.deb ...
+Unpacking bubblewrap (0.9.0-1ubuntu0.3) ...
+Selecting previously unselected package libstdlib-ocaml.
+Preparing to unpack .../01-libstdlib-ocaml_4.14.1-1ubuntu1_amd64.deb ...
+Unpacking libstdlib-ocaml (4.14.1-1ubuntu1) ...
+Selecting previously unselected package ocaml-base.
+Preparing to unpack .../02-ocaml-base_4.14.1-1ubuntu1_amd64.deb ...
+Unpacking ocaml-base (4.14.1-1ubuntu1) ...
+Selecting previously unselected package ledit.
+Preparing to unpack .../03-ledit_2.04-7build5_amd64.deb ...
+Unpacking ledit (2.04-7build5) ...
+Selecting previously unselected package libsuitesparseconfig7:amd64.
+Preparing to unpack .../04-libsuitesparseconfig7_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libsuitesparseconfig7:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libamd3:amd64.
+Preparing to unpack .../05-libamd3_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libamd3:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libcolamd3:amd64.
+Preparing to unpack .../06-libcolamd3_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libcolamd3:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libstdlib-ocaml-dev.
+Preparing to unpack .../07-libstdlib-ocaml-dev_4.14.1-1ubuntu1_amd64.deb ...
+Unpacking libstdlib-ocaml-dev (4.14.1-1ubuntu1) ...
+Selecting previously unselected package libcompiler-libs-ocaml-dev.
+Preparing to unpack .../08-libcompiler-libs-ocaml-dev_4.14.1-1ubuntu1_amd64.deb ...
+Unpacking libcompiler-libs-ocaml-dev (4.14.1-1ubuntu1) ...
+Selecting previously unselected package libglpk40:amd64.
+Preparing to unpack .../09-libglpk40_5.0-1build2_amd64.deb ...
+Unpacking libglpk40:amd64 (5.0-1build2) ...
+Selecting previously unselected package libgmpxx4ldbl:amd64.
+Preparing to unpack .../10-libgmpxx4ldbl_2%3a6.3.0+dfsg-2ubuntu6.1_amd64.deb ...
+Unpacking libgmpxx4ldbl:amd64 (2:6.3.0+dfsg-2ubuntu6.1) ...
+Selecting previously unselected package libgmp-dev:amd64.
+Preparing to unpack .../11-libgmp-dev_2%3a6.3.0+dfsg-2ubuntu6.1_amd64.deb ...
+Unpacking libgmp-dev:amd64 (2:6.3.0+dfsg-2ubuntu6.1) ...
+Selecting previously unselected package mercurial-common.
+Preparing to unpack .../12-mercurial-common_6.7.2-1ubuntu2.2_all.deb ...
+Unpacking mercurial-common (6.7.2-1ubuntu2.2) ...
+Selecting previously unselected package mercurial.
+Preparing to unpack .../13-mercurial_6.7.2-1ubuntu2.2_amd64.deb ...
+Unpacking mercurial (6.7.2-1ubuntu2.2) ...
+Selecting previously unselected package ocaml-interp.
+Preparing to unpack .../14-ocaml-interp_4.14.1-1ubuntu1_amd64.deb ...
+Unpacking ocaml-interp (4.14.1-1ubuntu1) ...
+Selecting previously unselected package ocaml.
+Preparing to unpack .../15-ocaml_4.14.1-1ubuntu1_amd64.deb ...
+Unpacking ocaml (4.14.1-1ubuntu1) ...
+Selecting previously unselected package ocaml-man.
+Preparing to unpack .../16-ocaml-man_4.14.1-1ubuntu1_all.deb ...
+Unpacking ocaml-man (4.14.1-1ubuntu1) ...
+Selecting previously unselected package opam-installer.
+Preparing to unpack .../17-opam-installer_2.1.5-1_amd64.deb ...
+Unpacking opam-installer (2.1.5-1) ...
+Selecting previously unselected package opam.
+Preparing to unpack .../18-opam_2.1.5-1_amd64.deb ...
+Unpacking opam (2.1.5-1) ...
+Selecting previously unselected package pkg-config:amd64.
+Preparing to unpack .../19-pkg-config_1.8.1-2build1_amd64.deb ...
+Unpacking pkg-config:amd64 (1.8.1-2build1) ...
+Setting up bubblewrap (0.9.0-1ubuntu0.3) ...
+Setting up mercurial-common (6.7.2-1ubuntu2.2) ...
+Setting up libgmpxx4ldbl:amd64 (2:6.3.0+dfsg-2ubuntu6.1) ...
+Setting up libstdlib-ocaml (4.14.1-1ubuntu1) ...
+Setting up ocaml-base (4.14.1-1ubuntu1) ...
+Setting up pkg-config:amd64 (1.8.1-2build1) ...
+Setting up opam-installer (2.1.5-1) ...
+Setting up libsuitesparseconfig7:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up ocaml-man (4.14.1-1ubuntu1) ...
+Setting up libgmp-dev:amd64 (2:6.3.0+dfsg-2ubuntu6.1) ...
+Setting up libamd3:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up mercurial (6.7.2-1ubuntu2.2) ...
+
+Creating config file /etc/mercurial/hgrc.d/hgext.rc with new version
+Setting up libstdlib-ocaml-dev (4.14.1-1ubuntu1) ...
+Setting up libcolamd3:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up ledit (2.04-7build5) ...
+update-alternatives: using /usr/bin/ledit to provide /usr/bin/readline-editor (readline-editor) in auto mode
+Setting up libcompiler-libs-ocaml-dev (4.14.1-1ubuntu1) ...
+Setting up ocaml-interp (4.14.1-1ubuntu1) ...
+Setting up libglpk40:amd64 (5.0-1build2) ...
+Setting up opam (2.1.5-1) ...
+Setting up ocaml (4.14.1-1ubuntu1) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc_proxy.so.2 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbb.so.12 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_adapter_opencl.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_5.so.3 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libumf.so.1 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtcm_debug.so.1 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc.so.2 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_loader.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libhwloc.so.15 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_0.so.3 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtcm.so.1 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbbind.so.3 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero_v2.so.0 is not a symbolic link
+
+Processing triggers for man-db (2.12.0-4build2) ...
+No configuration file found, using built-in defaults.
+Checking for available remotes: rsync and local, git, mercurial.
+  - you won't be able to use darcs repositories unless you install the darcs command on your system.
+
+
+<><> Fetching repository information ><><><><><><><><><><><><><><><><><><><><><>
+[default] Initialised
+default (at https://opam.ocaml.org): 
+    [INFO] opam is out-of-date. Please consider updating (https://opam.ocaml.org/doc/Install.html)
+
+default (at https://opam.ocaml.org): 
+    [INFO] please ensure to have GNU patch installed as `patch`. Otherwise update may fail silently (since it can't remove files).
+
+default (at https://opam.ocaml.org): 
+    [WARNING] opam >= 2.5.2 includes important security fixes; please consider upgrading (https://opam.ocaml.org/doc/Install.html)
+
+
+<><> Required setup - please read <><><><><><><><><><><><><><><><><><><><><><><>
+
+  In normal operation, opam only alters files within ~/.opam.
+
+  However, to best integrate with your system, some environment variables
+  should be set. If you allow it to, this initialisation step will update
+  your bash configuration by adding the following line to ~/.profile:
+
+    test -r /root/.opam/opam-init/init.sh && . /root/.opam/opam-init/init.sh > /dev/null 2> /dev/null || true
+
+  Otherwise, every time you want to access your opam installation, you will
+  need to run:
+
+    eval $(opam env)
+
+  You can always re-run this setup with 'opam init' later.
+
+[WARNING] Shell not updated in non-interactive mode: use --shell-setup
+
+<><> Installing new switch packages <><><><><><><><><><><><><><><><><><><><><><>
+Switch invariant: ["ocaml-base-compiler" {= "4.14.1"}]
+
+<><> Processing actions <><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+∗ installed base-bigarray.base
+∗ installed base-threads.base
+∗ installed base-unix.base
+∗ installed ocaml-options-vanilla.1
+⬇ retrieved ocaml-config.2  (2 extra sources)
+⬇ retrieved ocaml-base-compiler.4.14.1  (https://opam.ocaml.org/cache)
+∗ installed ocaml-base-compiler.4.14.1
+∗ installed ocaml-config.2
+∗ installed ocaml.4.14.1
+Done.
+# Run eval $(opam env --switch=coq820) to update the current shell environment
+The following actions will be performed:
+  ∗ install conf-pkg-config     5      [required by zarith]
+  ∗ install conf-linux-libc-dev 0      [required by coq-core]
+  ∗ install dune                3.23.1 [required by coq]
+  ∗ install rocq-native         1      [required by coq-native]
+  ∗ install conf-gmp            5      [required by zarith]
+  ∗ install ocamlfind           1.9.8  [required by coq-core]
+  ∗ install coq-native          1
+  ∗ install zarith              1.14   [required by coq-core]
+  ∗ install coq-core            8.20.1 [required by coq]
+  ∗ install coqide-server       8.20.1 [required by coq]
+  ∗ install coq-stdlib          8.20.1 [required by coq]
+  ∗ install coq                 8.20.1
+===== ∗ 12 =====
+
+<><> Processing actions <><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+⬇ retrieved conf-gmp.5  (https://opam.ocaml.org/cache)
+∗ installed conf-gmp.5
+∗ installed conf-linux-libc-dev.0
+⬇ retrieved conf-pkg-config.5  (2 extra sources)
+∗ installed conf-pkg-config.5
+⬇ retrieved coq.8.20.1  (https://opam.ocaml.org/cache)
+⬇ retrieved coqide-server.8.20.1  (cached)
+⬇ retrieved coq-stdlib.8.20.1  (https://opam.ocaml.org/cache)
+⬇ retrieved dune.3.23.1  (https://opam.ocaml.org/cache)
+∗ installed rocq-native.1
+∗ installed coq-native.1
+⬇ retrieved ocamlfind.1.9.8  (https://opam.ocaml.org/cache)
+⬇ retrieved zarith.1.14  (https://opam.ocaml.org/cache)
+⬇ retrieved coq-core.8.20.1  (https://opam.ocaml.org/cache)
+∗ installed ocamlfind.1.9.8
+∗ installed zarith.1.14
+∗ installed dune.3.23.1
+∗ installed coq-core.8.20.1
+∗ installed coqide-server.8.20.1
+∗ installed coq-stdlib.8.20.1
+∗ installed coq.8.20.1
+Done.
+# Run eval $(opam env) to update the current shell environment
+SETUP-OK
+SETUP-END
+Tue Dec  1 04:56:06 AM UTC 2026

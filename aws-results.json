@@ -1,0 +1,1334 @@
+[
+{
+"slug": "108-4-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_108_4_14_X.v",
+"status": "proved",
+"seconds": 186.4,
+"outside": []
+},
+{
+"slug": "108-4-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_108_4_14_Z.v",
+"status": "proved",
+"seconds": 229.4,
+"outside": []
+},
+{
+"slug": "108-8-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_108_8_14_X.v",
+"status": "proved",
+"seconds": 423.7,
+"outside": []
+},
+{
+"slug": "108-8-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_108_8_14_Z.v",
+"status": "proved",
+"seconds": 609.5,
+"outside": []
+},
+{
+"slug": "112-6-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_112_6_14_X.v",
+"status": "proved",
+"seconds": 252.1,
+"outside": []
+},
+{
+"slug": "112-6-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_112_6_14_Z.v",
+"status": "proved",
+"seconds": 180.2,
+"outside": []
+},
+{
+"slug": "116-2-15-b",
+"type": "X",
+"d": 15,
+"file": "gen/L_116_2_15_b_X.v",
+"status": "proved",
+"seconds": 212.4,
+"outside": []
+},
+{
+"slug": "116-2-15-b",
+"type": "Z",
+"d": 15,
+"file": "gen/L_116_2_15_b_Z.v",
+"status": "proved",
+"seconds": 124.3,
+"outside": []
+},
+{
+"slug": "120-12-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_120_12_14_X.v",
+"status": "proved",
+"seconds": 910.6,
+"outside": []
+},
+{
+"slug": "120-12-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_120_12_14_Z.v",
+"status": "proved",
+"seconds": 923.7,
+"outside": []
+},
+{
+"slug": "120-4-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_120_4_15_X.v",
+"status": "proved",
+"seconds": 541.0,
+"outside": []
+},
+{
+"slug": "120-4-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_120_4_15_Z.v",
+"status": "proved",
+"seconds": 613.3,
+"outside": []
+},
+{
+"slug": "120-8-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_120_8_14_X.v",
+"status": "proved",
+"seconds": 176.0,
+"outside": []
+},
+{
+"slug": "120-8-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_120_8_14_Z.v",
+"status": "proved",
+"seconds": 208.9,
+"outside": []
+},
+{
+"slug": "125-6-13",
+"type": "X",
+"d": 14,
+"file": "gen/L_125_6_13_X.v",
+"status": "proved",
+"seconds": 66.1,
+"outside": []
+},
+{
+"slug": "125-6-13",
+"type": "Z",
+"d": 13,
+"file": "gen/L_125_6_13_Z.v",
+"status": "proved",
+"seconds": 29.0,
+"outside": []
+},
+{
+"slug": "126-4-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_126_4_15_X.v",
+"status": "proved",
+"seconds": 521.3,
+"outside": []
+},
+{
+"slug": "126-4-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_126_4_15_Z.v",
+"status": "proved",
+"seconds": 542.9,
+"outside": []
+},
+{
+"slug": "126-6-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_126_6_14_X.v",
+"status": "proved",
+"seconds": 52.7,
+"outside": []
+},
+{
+"slug": "126-6-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_126_6_14_Z.v",
+"status": "proved",
+"seconds": 51.1,
+"outside": []
+},
+{
+"slug": "128-2-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_128_2_16_X.v",
+"status": "proved",
+"seconds": 312.6,
+"outside": []
+},
+{
+"slug": "128-2-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_128_2_16_Z.v",
+"status": "proved",
+"seconds": 414.3,
+"outside": []
+},
+{
+"slug": "140-6-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_140_6_15_X.v",
+"status": "proved",
+"seconds": 374.4,
+"outside": []
+},
+{
+"slug": "140-6-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_140_6_15_Z.v",
+"status": "proved",
+"seconds": 471.6,
+"outside": []
+},
+{
+"slug": "144-14-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_144_14_14_X.v",
+"status": "proved",
+"seconds": 628.3,
+"outside": []
+},
+{
+"slug": "144-14-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_144_14_14_Z.v",
+"status": "proved",
+"seconds": 589.8,
+"outside": []
+},
+{
+"slug": "144-4-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_144_4_16_X.v",
+"status": "proved",
+"seconds": 283.3,
+"outside": []
+},
+{
+"slug": "144-4-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_144_4_16_Z.v",
+"status": "proved",
+"seconds": 389.8,
+"outside": []
+},
+{
+"slug": "144-8-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_144_8_14_X.v",
+"status": "proved",
+"seconds": 116.5,
+"outside": []
+},
+{
+"slug": "144-8-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_144_8_14_Z.v",
+"status": "proved",
+"seconds": 131.0,
+"outside": []
+},
+{
+"slug": "146-18-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_146_18_14_X.v",
+"status": "proved",
+"seconds": 826.4,
+"outside": []
+},
+{
+"slug": "146-18-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_146_18_14_Z.v",
+"status": "proved",
+"seconds": 497.4,
+"outside": []
+},
+{
+"slug": "153-6-15",
+"type": "X",
+"d": 16,
+"file": "gen/L_153_6_15_X.v",
+"status": "proved",
+"seconds": 465.6,
+"outside": []
+},
+{
+"slug": "153-6-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_153_6_15_Z.v",
+"status": "proved",
+"seconds": 148.3,
+"outside": []
+},
+{
+"slug": "154-6-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_154_6_14_X.v",
+"status": "proved",
+"seconds": 42.2,
+"outside": []
+},
+{
+"slug": "154-6-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_154_6_14_Z.v",
+"status": "proved",
+"seconds": 50.6,
+"outside": []
+},
+{
+"slug": "154-6-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_154_6_16_X.v",
+"status": "proved",
+"seconds": 350.4,
+"outside": []
+},
+{
+"slug": "154-6-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_154_6_16_Z.v",
+"status": "proved",
+"seconds": 299.9,
+"outside": []
+},
+{
+"slug": "162-8-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_162_8_14_X.v",
+"status": "proved",
+"seconds": 36.4,
+"outside": []
+},
+{
+"slug": "162-8-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_162_8_14_Z.v",
+"status": "proved",
+"seconds": 32.9,
+"outside": []
+},
+{
+"slug": "162-8-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_162_8_15_X.v",
+"status": "proved",
+"seconds": 346.1,
+"outside": []
+},
+{
+"slug": "162-8-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_162_8_15_Z.v",
+"status": "proved",
+"seconds": 376.0,
+"outside": []
+},
+{
+"slug": "167-10-13",
+"type": "X",
+"d": 14,
+"file": "gen/L_167_10_13_X.v",
+"status": "proved",
+"seconds": 67.5,
+"outside": []
+},
+{
+"slug": "167-10-13",
+"type": "Z",
+"d": 13,
+"file": "gen/L_167_10_13_Z.v",
+"status": "proved",
+"seconds": 26.9,
+"outside": []
+},
+{
+"slug": "168-10-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_168_10_14_X.v",
+"status": "proved",
+"seconds": 47.6,
+"outside": []
+},
+{
+"slug": "168-10-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_168_10_14_Z.v",
+"status": "proved",
+"seconds": 41.1,
+"outside": []
+},
+{
+"slug": "168-12-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_168_12_15_X.v",
+"status": "proved",
+"seconds": 403.3,
+"outside": []
+},
+{
+"slug": "168-12-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_168_12_15_Z.v",
+"status": "proved",
+"seconds": 358.6,
+"outside": []
+},
+{
+"slug": "168-20-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_168_20_14_X.v",
+"status": "proved",
+"seconds": 384.8,
+"outside": []
+},
+{
+"slug": "168-20-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_168_20_14_Z.v",
+"status": "proved",
+"seconds": 319.0,
+"outside": []
+},
+{
+"slug": "168-4-14-b",
+"type": "X",
+"d": 14,
+"file": "gen/L_168_4_14_b_X.v",
+"status": "proved",
+"seconds": 32.5,
+"outside": []
+},
+{
+"slug": "168-4-14-b",
+"type": "Z",
+"d": 14,
+"file": "gen/L_168_4_14_b_Z.v",
+"status": "proved",
+"seconds": 35.7,
+"outside": []
+},
+{
+"slug": "168-6-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_168_6_16_X.v",
+"status": "proved",
+"seconds": 398.6,
+"outside": []
+},
+{
+"slug": "168-6-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_168_6_16_Z.v",
+"status": "proved",
+"seconds": 372.8,
+"outside": []
+},
+{
+"slug": "170-32-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_170_32_14_X.v",
+"status": "proved",
+"seconds": 4020.6,
+"outside": []
+},
+{
+"slug": "170-32-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_170_32_14_Z.v",
+"status": "proved",
+"seconds": 3218.8,
+"outside": []
+},
+{
+"slug": "174-4-18",
+"type": "X",
+"d": 18,
+"file": "gen/L_174_4_18_X.v",
+"status": "proved",
+"seconds": 3010.4,
+"outside": []
+},
+{
+"slug": "174-4-18",
+"type": "Z",
+"d": 18,
+"file": "gen/L_174_4_18_Z.v",
+"status": "proved",
+"seconds": 2672.0,
+"outside": []
+},
+{
+"slug": "180-16-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_180_16_14_X.v",
+"status": "proved",
+"seconds": 119.6,
+"outside": []
+},
+{
+"slug": "180-16-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_180_16_14_Z.v",
+"status": "proved",
+"seconds": 87.8,
+"outside": []
+},
+{
+"slug": "180-18-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_180_18_14_X.v",
+"status": "proved",
+"seconds": 299.0,
+"outside": []
+},
+{
+"slug": "180-18-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_180_18_14_Z.v",
+"status": "proved",
+"seconds": 294.8,
+"outside": []
+},
+{
+"slug": "180-2-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_180_2_15_X.v",
+"status": "proved",
+"seconds": 76.0,
+"outside": []
+},
+{
+"slug": "180-2-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_180_2_15_Z.v",
+"status": "proved",
+"seconds": 98.1,
+"outside": []
+},
+{
+"slug": "180-20-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_180_20_14_X.v",
+"status": "proved",
+"seconds": 305.2,
+"outside": []
+},
+{
+"slug": "180-20-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_180_20_14_Z.v",
+"status": "proved",
+"seconds": 330.9,
+"outside": []
+},
+{
+"slug": "180-22-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_180_22_14_X.v",
+"status": "proved",
+"seconds": 338.4,
+"outside": []
+},
+{
+"slug": "180-22-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_180_22_14_Z.v",
+"status": "proved",
+"seconds": 325.0,
+"outside": []
+},
+{
+"slug": "180-4-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_180_4_14_X.v",
+"status": "proved",
+"seconds": 52.9,
+"outside": []
+},
+{
+"slug": "180-4-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_180_4_14_Z.v",
+"status": "proved",
+"seconds": 43.6,
+"outside": []
+},
+{
+"slug": "180-4-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_180_4_15_X.v",
+"status": "proved",
+"seconds": 104.3,
+"outside": []
+},
+{
+"slug": "180-4-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_180_4_15_Z.v",
+"status": "proved",
+"seconds": 94.0,
+"outside": []
+},
+{
+"slug": "180-8-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_180_8_16_X.v",
+"status": "proved",
+"seconds": 361.4,
+"outside": []
+},
+{
+"slug": "180-8-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_180_8_16_Z.v",
+"status": "proved",
+"seconds": 314.3,
+"outside": []
+},
+{
+"slug": "186-10-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_186_10_14_X.v",
+"status": "proved",
+"seconds": 48.7,
+"outside": []
+},
+{
+"slug": "186-10-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_186_10_14_Z.v",
+"status": "proved",
+"seconds": 41.2,
+"outside": []
+},
+{
+"slug": "186-14-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_186_14_15_X.v",
+"status": "proved",
+"seconds": 295.3,
+"outside": []
+},
+{
+"slug": "186-14-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_186_14_15_Z.v",
+"status": "proved",
+"seconds": 284.4,
+"outside": []
+},
+{
+"slug": "186-20-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_186_20_16_X.v",
+"status": "proved",
+"seconds": 3561.6,
+"outside": []
+},
+{
+"slug": "186-20-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_186_20_16_Z.v",
+"status": "proved",
+"seconds": 3941.4,
+"outside": []
+},
+{
+"slug": "192-8-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_192_8_16_X.v",
+"status": "proved",
+"seconds": 299.7,
+"outside": []
+},
+{
+"slug": "192-8-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_192_8_16_Z.v",
+"status": "proved",
+"seconds": 258.4,
+"outside": []
+},
+{
+"slug": "196-2-14-b",
+"type": "X",
+"d": 14,
+"file": "gen/L_196_2_14_b_X.v",
+"status": "proved",
+"seconds": 32.8,
+"outside": []
+},
+{
+"slug": "196-2-14-b",
+"type": "Z",
+"d": 14,
+"file": "gen/L_196_2_14_b_Z.v",
+"status": "proved",
+"seconds": 46.3,
+"outside": []
+},
+{
+"slug": "200-8-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_200_8_14_X.v",
+"status": "proved",
+"seconds": 49.4,
+"outside": []
+},
+{
+"slug": "200-8-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_200_8_14_Z.v",
+"status": "proved",
+"seconds": 57.9,
+"outside": []
+},
+{
+"slug": "210-26-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_210_26_14_X.v",
+"status": "proved",
+"seconds": 184.1,
+"outside": []
+},
+{
+"slug": "210-26-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_210_26_14_Z.v",
+"status": "proved",
+"seconds": 189.1,
+"outside": []
+},
+{
+"slug": "210-8-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_210_8_16_X.v",
+"status": "proved",
+"seconds": 436.1,
+"outside": []
+},
+{
+"slug": "210-8-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_210_8_16_Z.v",
+"status": "proved",
+"seconds": 404.5,
+"outside": []
+},
+{
+"slug": "216-4-18",
+"type": "X",
+"d": 18,
+"file": "gen/L_216_4_18_X.v",
+"status": "proved",
+"seconds": 3987.3,
+"outside": []
+},
+{
+"slug": "216-4-18",
+"type": "Z",
+"d": 18,
+"file": "gen/L_216_4_18_Z.v",
+"status": "proved",
+"seconds": 3328.4,
+"outside": []
+},
+{
+"slug": "216-8-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_216_8_14_X.v",
+"status": "proved",
+"seconds": 68.3,
+"outside": []
+},
+{
+"slug": "216-8-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_216_8_14_Z.v",
+"status": "proved",
+"seconds": 74.9,
+"outside": []
+},
+{
+"slug": "216-8-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_216_8_16_X.v",
+"status": "proved",
+"seconds": 356.4,
+"outside": []
+},
+{
+"slug": "216-8-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_216_8_16_Z.v",
+"status": "proved",
+"seconds": 367.1,
+"outside": []
+},
+{
+"slug": "224-18-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_224_18_15_X.v",
+"status": "proved",
+"seconds": 240.0,
+"outside": []
+},
+{
+"slug": "224-18-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_224_18_15_Z.v",
+"status": "proved",
+"seconds": 213.8,
+"outside": []
+},
+{
+"slug": "238-6-18",
+"type": "X",
+"d": 18,
+"file": "gen/L_238_6_18_X.v",
+"status": "proved",
+"seconds": 3108.6,
+"outside": []
+},
+{
+"slug": "238-6-18",
+"type": "Z",
+"d": 18,
+"file": "gen/L_238_6_18_Z.v",
+"status": "proved",
+"seconds": 2725.4,
+"outside": []
+},
+{
+"slug": "240-8-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_240_8_14_X.v",
+"status": "proved",
+"seconds": 72.1,
+"outside": []
+},
+{
+"slug": "240-8-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_240_8_14_Z.v",
+"status": "proved",
+"seconds": 91.5,
+"outside": []
+},
+{
+"slug": "240-8-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_240_8_16_X.v",
+"status": "proved",
+"seconds": 478.1,
+"outside": []
+},
+{
+"slug": "240-8-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_240_8_16_Z.v",
+"status": "proved",
+"seconds": 438.1,
+"outside": []
+},
+{
+"slug": "252-12-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_252_12_16_X.v",
+"status": "proved",
+"seconds": 284.4,
+"outside": []
+},
+{
+"slug": "252-12-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_252_12_16_Z.v",
+"status": "proved",
+"seconds": 269.1,
+"outside": []
+},
+{
+"slug": "264-4-19",
+"type": "X",
+"d": 19,
+"file": "gen/L_264_4_19_X.v",
+"status": "proved",
+"seconds": 8474.1,
+"outside": []
+},
+{
+"slug": "264-4-19",
+"type": "Z",
+"d": 19,
+"file": "gen/L_264_4_19_Z.v",
+"status": "proved",
+"seconds": 5878.7,
+"outside": []
+},
+{
+"slug": "264-8-18",
+"type": "X",
+"d": 18,
+"file": "gen/L_264_8_18_X.v",
+"status": "proved",
+"seconds": 3868.1,
+"outside": []
+},
+{
+"slug": "264-8-18",
+"type": "Z",
+"d": 18,
+"file": "gen/L_264_8_18_Z.v",
+"status": "proved",
+"seconds": 3110.1,
+"outside": []
+},
+{
+"slug": "280-6-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_280_6_15_X.v",
+"status": "proved",
+"seconds": 329.0,
+"outside": []
+},
+{
+"slug": "280-6-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_280_6_15_Z.v",
+"status": "proved",
+"seconds": 314.9,
+"outside": []
+},
+{
+"slug": "288-12-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_288_12_16_X.v",
+"status": "proved",
+"seconds": 484.6,
+"outside": []
+},
+{
+"slug": "288-12-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_288_12_16_Z.v",
+"status": "proved",
+"seconds": 436.2,
+"outside": []
+},
+{
+"slug": "288-12-18",
+"type": "X",
+"d": 18,
+"file": "gen/L_288_12_18_X.v",
+"status": "proved",
+"seconds": 2436.5,
+"outside": []
+},
+{
+"slug": "288-12-18",
+"type": "Z",
+"d": 18,
+"file": "gen/L_288_12_18_Z.v",
+"status": "proved",
+"seconds": 2155.2,
+"outside": []
+},
+{
+"slug": "288-16-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_288_16_16_X.v",
+"status": "proved",
+"seconds": 437.8,
+"outside": []
+},
+{
+"slug": "288-16-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_288_16_16_Z.v",
+"status": "proved",
+"seconds": 395.4,
+"outside": []
+},
+{
+"slug": "288-4-20",
+"type": "X",
+"d": 20,
+"file": "gen/L_288_4_20_X.v",
+"status": "proved",
+"seconds": 22012.3,
+"outside": []
+},
+{
+"slug": "288-4-20",
+"type": "Z",
+"d": 20,
+"file": "gen/L_288_4_20_Z.v",
+"status": "proved",
+"seconds": 17704.2,
+"outside": []
+},
+{
+"slug": "288-6-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_288_6_16_X.v",
+"status": "proved",
+"seconds": 598.6,
+"outside": []
+},
+{
+"slug": "288-6-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_288_6_16_Z.v",
+"status": "proved",
+"seconds": 489.7,
+"outside": []
+},
+{
+"slug": "294-10-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_294_10_14_X.v",
+"status": "proved",
+"seconds": 166.5,
+"outside": []
+},
+{
+"slug": "294-10-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_294_10_14_Z.v",
+"status": "proved",
+"seconds": 145.8,
+"outside": []
+},
+{
+"slug": "294-24-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_294_24_16_X.v",
+"status": "proved",
+"seconds": 540.9,
+"outside": []
+},
+{
+"slug": "294-24-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_294_24_16_Z.v",
+"status": "proved",
+"seconds": 473.1,
+"outside": []
+},
+{
+"slug": "300-32-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_300_32_15_X.v",
+"status": "proved",
+"seconds": 490.9,
+"outside": []
+},
+{
+"slug": "300-32-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_300_32_15_Z.v",
+"status": "proved",
+"seconds": 470.7,
+"outside": []
+},
+{
+"slug": "300-8-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_300_8_14_X.v",
+"status": "proved",
+"seconds": 201.9,
+"outside": []
+},
+{
+"slug": "300-8-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_300_8_14_Z.v",
+"status": "proved",
+"seconds": 158.2,
+"outside": []
+},
+{
+"slug": "330-34-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_330_34_14_X.v",
+"status": "proved",
+"seconds": 157.5,
+"outside": []
+},
+{
+"slug": "330-34-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_330_34_14_Z.v",
+"status": "proved",
+"seconds": 135.1,
+"outside": []
+},
+{
+"slug": "340-16-18",
+"type": "X",
+"d": 18,
+"file": "gen/L_340_16_18_X.v",
+"status": "proved",
+"seconds": 3022.9,
+"outside": []
+},
+{
+"slug": "340-16-18",
+"type": "Z",
+"d": 18,
+"file": "gen/L_340_16_18_Z.v",
+"status": "proved",
+"seconds": 2193.9,
+"outside": []
+},
+{
+"slug": "350-6-17",
+"type": "X",
+"d": 17,
+"file": "gen/L_350_6_17_X.v",
+"status": "proved",
+"seconds": 2216.1,
+"outside": []
+},
+{
+"slug": "350-6-17",
+"type": "Z",
+"d": 17,
+"file": "gen/L_350_6_17_Z.v",
+"status": "proved",
+"seconds": 2158.6,
+"outside": []
+},
+{
+"slug": "360-20-20",
+"type": "X",
+"d": 20,
+"file": "gen/L_360_20_20_X.v",
+"status": "proved",
+"seconds": 21905.0,
+"outside": []
+},
+{
+"slug": "360-20-20",
+"type": "Z",
+"d": 20,
+"file": "gen/L_360_20_20_Z.v",
+"status": "proved",
+"seconds": 20105.6,
+"outside": []
+},
+{
+"slug": "373-8-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_373_8_15_X.v",
+"status": "proved",
+"seconds": 2799.2,
+"outside": []
+},
+{
+"slug": "373-8-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_373_8_15_Z.v",
+"status": "proved",
+"seconds": 2701.9,
+"outside": []
+},
+{
+"slug": "378-24-16",
+"type": "X",
+"d": 16,
+"file": "gen/L_378_24_16_X.v",
+"status": "proved",
+"seconds": 762.6,
+"outside": []
+},
+{
+"slug": "378-24-16",
+"type": "Z",
+"d": 16,
+"file": "gen/L_378_24_16_Z.v",
+"status": "proved",
+"seconds": 700.2,
+"outside": []
+},
+{
+"slug": "392-102-14",
+"type": "X",
+"d": 14,
+"file": "gen/L_392_102_14_X.v",
+"status": "proved",
+"seconds": 1192.9,
+"outside": []
+},
+{
+"slug": "392-102-14",
+"type": "Z",
+"d": 14,
+"file": "gen/L_392_102_14_Z.v",
+"status": "proved",
+"seconds": 1130.9,
+"outside": []
+},
+{
+"slug": "392-8-15",
+"type": "X",
+"d": 15,
+"file": "gen/L_392_8_15_X.v",
+"status": "proved",
+"seconds": 3410.7,
+"outside": []
+},
+{
+"slug": "392-8-15",
+"type": "Z",
+"d": 15,
+"file": "gen/L_392_8_15_Z.v",
+"status": "proved",
+"seconds": 3139.8,
+"outside": []
+},
+{
+"slug": "98-6-14-b",
+"type": "X",
+"d": 14,
+"file": "gen/L_98_6_14_b_X.v",
+"status": "proved",
+"seconds": 873.0,
+"outside": []
+},
+{
+"slug": "98-6-14-b",
+"type": "Z",
+"d": 14,
+"file": "gen/L_98_6_14_b_Z.v",
+"status": "proved",
+"seconds": 1419.1,
+"outside": []
+}
+]
